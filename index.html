@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня «Зерно»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Зерно</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">О кофейне</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#features">Почему мы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>О кофейне</h2>
+            <article>
+                <p>«Зерно» — небольшая кофейня в центре города. Мы обжариваем зёрна сами, готовим десерты каждое утро и стараемся, чтобы каждый гость чувствовал себя как дома.</p>
+                <p>У нас тихо, есть розетки и быстрый Wi-Fi — можно поработать, почитать или просто встретиться с друзьями.</p>
+            </article>
+        </section>
+
+        <section id="menu">
+            <h2>Меню</h2>
+            <div class="cards">
+                <div class="card" onclick="changeColor(this)">
+                    <strong>Эспрессо</strong><br>150 ₽
+                </div>
+                <div class="card" onclick="changeColor(this)">
+                    <strong>Капучино</strong><br>220 ₽
+                </div>
+                <div class="card" onclick="changeColor(this)">
+                    <strong>Раф ванильный</strong><br>250 ₽
+                </div>
+                <div class="card" onclick="changeColor(this)">
+                    <strong>Круассан</strong><br>180 ₽
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <h2>Почему мы</h2>
+            <ul class="skills-list">
+                <li>Свежая обжарка зерна каждую неделю</li>
+                <li>Десерты собственного производства</li>
+                <li>Уютный зал и веранда летом</li>
+                <li>Скидка 10% на напиток с собой</li>
+            </ul>
+        </section>
+
+        <section id="contacts">
+        <h2>Контакты</h2>
+        <p>г. Москва, ул. Примерная, 12<br>Ежедневно с 8:00 до 22:00</p>
+
+        <div class="booking">
+            <button id="hello-btn" class="btn">Забронировать столик</button>
+
+            <div id="booking-form" class="booking-form">
+                <input type="tel" id="phone-input" placeholder="Введите номер телефона" />
+                <button id="confirm-btn" class="btn">Подтвердить</button>
+            </div>
+        </div>
+
+    <div class="buttons">
+        <button id="count-btn" class="btn">Добавить гостя</button>
+        <button id="date-btn" class="btn">Показать дату</button>
+    </div>
+    <p id="count-text">Гостей: 0</p>
+    <p id="date-text"></p>
+</section>
+    </main>
+
+    <footer>
+    <p>© Кофейня «Зерно», 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
